@@ -1,23 +1,30 @@
 # Hi, I'm Danyil
 
-**Business analysis · Process improvement · Applied AI**
+**Business analysis · Process automation · Applied AI**
 
-I'm an Information Management student in Warsaw and a supply chain intern. I like looking at how people get work done, especially the steps that involve copying data, checking exceptions or searching for the right information.
+I study Information Management in Warsaw and work in supply chain. I build tools for the parts of a job that take too many clicks, and I like figuring out what happens when one step goes wrong.
 
-## Questions that shape my work
+[Explore my portfolio](https://github.com/dnikul/applied-portfolio) &nbsp; · &nbsp; [View the tests](https://github.com/dnikul/applied-portfolio/blob/main/portfolio.test.cjs) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/-danyilnikulin/)
 
-| Area | What I want to understand |
+## What I'm working on
+
+### [Multilingual knowledge assistant](https://github.com/dnikul/applied-portfolio/blob/main/cases/assistant.md)
+
+For my bachelor's thesis, I'm building a Telegram assistant that answers training questions using a Notion knowledge base. One design challenge is deciding when to ask a follow-up question and when to hand the request to a person.
+
+`Python` `ChromaDB` `Gemini API` `RAG`
+
+### [Supply chain automation](https://github.com/dnikul/applied-portfolio/blob/main/cases/operations.md)
+
+I use Excel VBA and SAP GUI Scripting to automate repetitive work. If a batch stops halfway through, I want the next person to know which items succeeded, which need correction and which need checking before a retry.
+
+## Selected projects
+
+| Project | What I worked on |
 | :--- | :--- |
-| **Process automation** | Which steps can we simplify before we automate anything? |
-| **Applied AI** | When should an assistant answer, ask a follow-up question or bring in a person? |
-| **Product analytics** | When people try a new feature, what tells us they found it useful enough to come back? |
+| [Senior Bot](https://github.com/dnikul/applied-portfolio/blob/main/cases/directory.md) | Collected 1,144 directory listings with Python and explored how to match records without confusing similarly named clubs. |
+| [Product analytics](https://github.com/dnikul/applied-portfolio/blob/main/cases/cohorts.md) | Calculated revenue per install across weekly cohorts. [Try the SQL example](https://github.com/dnikul/applied-portfolio/blob/main/cohorts.sql). |
+| [Chicago food inspections](https://github.com/dnikul/applied-portfolio/blob/main/cases/inspections.md) | Our team compared three classification models and examined how to prioritize inspections. |
+| [Flappy Red](https://github.com/dnikul/applied-portfolio/blob/main/cases/game.md) | Our team built a JavaScript arcade game with Canvas and persistent player progress. |
 
-## How I approach a problem
-
-I start with a real example and walk through it from the user's side. Then I sketch a smaller version of the workflow, build a prototype and try the awkward cases first.
-
-One test I like for any automation is simple. **If it stops halfway through, can the next person tell what happened and pick up where it left off?**
-
----
-
-**Warsaw, Poland** &nbsp; · &nbsp; [Connect with me on LinkedIn](https://www.linkedin.com/in/-danyilnikulin/)
+The [code examples](https://github.com/dnikul/applied-portfolio/blob/main/decisions.cjs) use fictional data so you can test the decisions behind the projects locally.
