@@ -16,7 +16,9 @@ For my bachelor's thesis, I'm building a Telegram assistant that answers trainin
 
 ### [Supply chain automation](https://github.com/dnikul/applied-portfolio/blob/main/cases/operations.md)
 
-I use Excel VBA and SAP GUI Scripting to automate repetitive work. If a batch stops halfway through, I want the next person to know which items succeeded, which need correction and which need checking before a retry.
+[Run order flow](https://dnikul.github.io/applied-portfolio/sap/OrderFlow.html) · [Run ME52N updates](https://dnikul.github.io/applied-portfolio/sap/ProcurementDemo.html)
+
+I built more complex SAP automations in Excel VBA using SAP GUI Scripting. These simplified browser demos illustrate the workflows with fictional records. If a batch stops halfway through, I want the next person to know which items succeeded, which need correction and which need checking before a retry.
 
 ## Selected projects
 
@@ -24,6 +26,6 @@ I use Excel VBA and SAP GUI Scripting to automate repetitive work. If a batch st
 | :--- | :--- |
 | [Senior Bot · Python](https://github.com/dnikul/senior-clubs-data-pipeline) | Collected 1,144 directory listings with Python and explored how to match records without confusing similarly named clubs. |
 | [Product analytics](https://github.com/dnikul/applied-portfolio/blob/main/cases/cohorts.md) | Calculated revenue per install across weekly cohorts. [Try the SQL example](https://github.com/dnikul/applied-portfolio/blob/main/cohorts.sql). |
-| [Flappy Red](https://github.com/dnikul/applied-portfolio/blob/main/cases/game.md) | Our team built a JavaScript arcade game with Canvas and persistent player progress. [Run the save and recovery example](https://github.com/dnikul/applied-portfolio/blob/main/progress.cjs). |
+| [Play Flappy Red](https://dnikul.github.io/applied-portfolio/flappy-red/) | Our team built a JavaScript arcade game with Canvas and persistent player progress. [Inspect the save and recovery code](https://github.com/dnikul/applied-portfolio/blob/main/progress.cjs). |
 
 The [code examples](https://github.com/dnikul/applied-portfolio/blob/main/decisions.cjs) use fictional data so you can test the decisions behind the projects locally.
