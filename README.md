@@ -24,7 +24,6 @@ I use Excel VBA and SAP GUI Scripting to automate repetitive work. If a batch st
 | :--- | :--- |
 | [Senior Bot · Python](https://github.com/dnikul/senior-clubs-data-pipeline) | Collected 1,144 directory listings with Python and explored how to match records without confusing similarly named clubs. |
 | [Product analytics](https://github.com/dnikul/applied-portfolio/blob/main/cases/cohorts.md) | Calculated revenue per install across weekly cohorts. [Try the SQL example](https://github.com/dnikul/applied-portfolio/blob/main/cohorts.sql). |
-| [Chicago food inspections](https://github.com/dnikul/applied-portfolio/blob/main/cases/inspections.md) | Our team compared three classification models and examined how to prioritize inspections. |
-| [Flappy Red](https://github.com/dnikul/applied-portfolio/blob/main/cases/game.md) | Our team built a JavaScript arcade game with Canvas and persistent player progress. |
+| [Flappy Red](https://github.com/dnikul/applied-portfolio/blob/main/cases/game.md) | Our team built a JavaScript arcade game with Canvas and persistent player progress. [Run the save and recovery example](https://github.com/dnikul/applied-portfolio/blob/main/progress.cjs). |
 
 The [code examples](https://github.com/dnikul/applied-portfolio/blob/main/decisions.cjs) use fictional data so you can test the decisions behind the projects locally.
