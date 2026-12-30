@@ -4,7 +4,7 @@
 
 I study Information Management in Warsaw and work in supply chain. I build tools for the parts of a job that take too many clicks, and I like figuring out what happens when one step goes wrong.
 
-[Explore my portfolio](https://github.com/dnikul/applied-portfolio) &nbsp; · &nbsp; [View the tests](https://github.com/dnikul/applied-portfolio/blob/main/portfolio.test.cjs) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/-danyilnikulin/)
+[Visit my portfolio website](https://dnikul.github.io/applied-portfolio/) &nbsp; · &nbsp; [Browse the source](https://github.com/dnikul/applied-portfolio) &nbsp; · &nbsp; [View the tests](https://github.com/dnikul/applied-portfolio/blob/main/portfolio.test.cjs) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/-danyilnikulin/)
 
 ## What I'm working on
 
@@ -25,6 +25,7 @@ I built more complex SAP automations in Excel VBA using SAP GUI Scripting. These
 | Project | What I worked on |
 | :--- | :--- |
 | [Senior Bot · Python](https://github.com/dnikul/senior-clubs-data-pipeline) | Collected 1,144 directory listings with Python and explored how to match records without confusing similarly named clubs. |
+| [Chicago food inspections](https://dnikul.github.io/applied-portfolio/chicago/results.html) | University team project comparing classification models in Python. Includes the original Colab charts and saved evaluation results. |
 | [Product analytics](https://github.com/dnikul/applied-portfolio/blob/main/cases/cohorts.md) | Calculated revenue per install across weekly cohorts. [Try the SQL example](https://github.com/dnikul/applied-portfolio/blob/main/cohorts.sql). |
 | [Play Flappy Red](https://dnikul.github.io/applied-portfolio/flappy-red/) | Our team built a JavaScript arcade game with Canvas and persistent player progress. [Inspect the save and recovery code](https://github.com/dnikul/applied-portfolio/blob/main/progress.cjs). |
 
